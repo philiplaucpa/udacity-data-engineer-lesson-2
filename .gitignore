@@ -1,0 +1,12 @@
+# Secrets / environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Stray Windows redirect artifact
+nul
